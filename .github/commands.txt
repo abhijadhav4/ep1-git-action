@@ -1,0 +1,28 @@
+# Initialize git in your project folder
+git init
+
+# Create and switch to the exact branch your workflow is listening to
+git checkout -b ci-lyari
+
+# Stage your workflow files
+git add .
+
+# Save your work locally
+git commit -m "fix: correct bheem workflow syntax and branch"
+
+# Link to your online repository (Replace with your actual GitHub URL)
+git remote add origin https://github.com
+
+# Push the code directly to the tracked branch
+git push -u origin ci-lyari
+
+
+
+Steps 4: 
+
+Watch the Execution Live
+Open your web browser and go to your GitHub Repository page.
+Click on the "Actions" tab located at the top center menu bar.
+You will see "Testing Kirmada Detection Mission" running with a yellow spinning circle.
+Click on the commit message to see "Bheem builds a temporary battle camp" 
+and execute its real-time text steps.

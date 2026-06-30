@@ -1,0 +1,32 @@
+# ⚔️ Chhota Bheem vs Kirmada Mission
+
+name: Testing Kirmada Detection Mission
+
+on:
+
+  # 🧿 Whenever Kirmada attacks the kingdom
+  push:
+    branches:
+      - ci-lyari
+
+  # 🤝 Whenever villagers request to join Bheem's army
+  pull-request:
+    branches:
+      - ci-lyari
+
+jobs:
+
+  build:
+
+    # 🏕️ Bheem builds a temporary battle camp
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Jaggu checks if Kirmada has arrived
+
+        run: echo "⚔️ Kirmada Alert! Starting battle testing..."
+
+      - name: Bheem defeats Kirmada
+
+        run: echo "🎉 Victory! Dholakpur is safe."

@@ -10,7 +10,7 @@ on:
       - ci-lyari
 
   # 🤝 Whenever villagers request to join Bheem's army
-  pull-request:
+  pull_request:
     branches:
       - ci-lyari
 
